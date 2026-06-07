@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday My Love 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background: linear-gradient(135deg,#ffdde1,#ee9ca7,#fad0c4);
+overflow-x:hidden;
+color:#fff;
+}
+
+/* HEARTS */
+.heart{
+position:fixed;
+top:-10px;
+color:#ff2d75;
+font-size:18px;
+animation:fall 7s linear infinite;
+opacity:0.7;
+z-index:1;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+}
+
+/* HEADER */
+header{
+text-align:center;
+padding:60px 20px 20px;
+}
+
+header h1{
+font-size:55px;
+text-shadow:0 0 20px rgba(0,0,0,0.3);
+animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{transform:scale(1);}
+to{transform:scale(1.05);}
+}
+
+header p{
+max-width:800px;
+margin:20px auto;
+background:rgba(255,255,255,0.15);
+padding:20px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+font-size:17px;
+line-height:1.8;
+}
+
+/* BUTTON */
+.btn{
+padding:12px 25px;
+background:#ff2d75;
+color:white;
+border:none;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+transition:0.3s;
+margin:10px;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+/* IMAGE CARDS */
+.section-title{
+text-align:center;
+font-size:30px;
+margin:40px 0 20px;
+}
+
+.card{
+width:90%;
+max-width:900px;
+margin:30px auto;
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(15px);
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 20px 40px rgba(0,0,0,0.3);
+}
+
+.card img{
+width:100%;
+height:auto;
+max-height:500px;
+object-fit:contain;
+background:rgba(255,255,255,0.2);
+padding:10px;
+}
+
+/* ================= POPUP SYSTEM FIX ================= */
+
+/* OVERLAY (COMMON) */
+#overlay,
+#apologyOverlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+display:none;
+z-index:999;
+}
+
+/* MODAL (COMMON) */
+#modal,
+#apologyModal{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%) scale(0.7);
+background:white;
+color:#333;
+padding:30px;
+border-radius:20px;
+width:90%;
+max-width:600px;
+text-align:center;
+display:none;
+opacity:0;
+transition:0.4s ease;
+z-index:1000;
+}
+
+/* ACTIVE STATE */
+#modal.show,
+#apologyModal.show{
+opacity:1;
+transform:translate(-50%,-50%) scale(1);
+}
+
+/* HEADINGS */
+#modal h2,
+#apologyModal h2{
+color:#ff2d75;
+margin-bottom:15px;
+}
+
+/* TEXT */
+#modal p,
+#apologyModal p{
+line-height:1.8;
+font-size:16px;
+}
+
+/* CLOSE BUTTON */
+.close{
+margin-top:20px;
+padding:10px 20px;
+background:#ff2d75;
+color:white;
+border:none;
+border-radius:20px;
+cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+text-align:center;
+padding:40px;
+font-size:14px;
+opacity:0.8;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+header h1{font-size:32px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEARTS -->
+<script>
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="💖";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=Math.random()*20+10+"px";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),7000);
+}
+setInterval(createHeart,250);
+</script>
+
+<!-- MUSIC -->
+<audio autoplay loop>
+<source src="song.mp3" type="audio/mp3">
+</audio>
+
+<!-- HEADER -->
+<header>
+<h1>🎉 Happy Birthday My Love 💖</h1>
+
+<p>
+Happy Birthday to the most incredible person I’ve ever known 🎂💖
+
+Today isn’t just your birthday… it feels like a reminder of how lucky the world is that you exist. And for me, it’s even more special because somewhere in this big universe, I got the chance to have you in my life.
+
+You are not just someone I care about you are the calm in my chaos, the smile in my worst days, and the peace I never knew I needed. Life feels lighter, softer, and more meaningful when you’re around. Even the simplest moments turn into memories when they’re with you.
+
+I don’t think love is always about big words or perfect moments. For me, it’s in the little things ... the way you exist, the way you make things feel right without even trying, and the way my world feels a little less empty just because you’re in it.
+
+I may not say it every day, but I truly admire you , your personality, your energy, your way of thinking, and everything that makes you you. Honestly, I don’t want perfection. I want you, exactly as you are.
+
+On your special day, I just wish you everything good this world has to offer. May you achieve everything you dream of, may you always stay surrounded by love, peace, and happiness, and may you never lose that spark that makes you so different from everyone else.
+
+And no matter where life goes, just remember this , you are deeply appreciated, genuinely cared for, and quietly loved more than you probably realize ❤️
+
+Happy Birthday, my favvvvv person 🎉👑
+You’ll always have a special place in my heart 💖
+</p>
+</header>
+
+<!-- 💌 LOVE LETTER BUTTON (FIXED POSITION) -->
+<div style="text-align:center; margin:20px 0 40px;">
+<button class="btn" onclick="openLetter()">💌 Open Love Letter</button>
+</div>
+
+<!-- IMAGES -->
+<h2 class="section-title">💖 Our Beautiful Memories</h2>
+
+<div class="card"><img src="images%20ha/PhotoCollage_1767638278826.jpg"></div>
+<div class="card"><img src="images%20ha/PhotoCollage_1772466306665.jpg"></div>
+<div class="card"><img src="images%20ha/PhotoCollage_1774120362119.jpg"></div>
+<div class="card"><img src="images%20ha/PhotoCollage_1774204660224.jpg"></div>
+<div class="card"><img src="images%20ha/PhotoCollage_1780059914660.jpg"></div>
+<div class="card"><img src="images%20ha/WA_1774794359669.jpeg"></div>
+
+<!-- APOLOGY BUTTON (END) -->
+<div style="text-align:center; margin:60px 0 80px;">
+<button class="btn" onclick="openApology()">💌 My Apology</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+Made with endless love 💖
+</footer>
+
+<!-- LOVE LETTER -->
+<div id="overlay"></div>
+<div id="modal">
+<h2>💌 My Forever Love Letter</h2>
+<p>
+Happy Birthday my love ❤️<br><br>
+Hey you… 💖
+
+I don’t even know where to start because every time I think about you, my words just get lost somewhere between my feelings and my heartbeat.
+
+But I still want to try… because you deserve to know how deeply you are felt, missed, and loved.
+
+You are not just someone I think about randomly… you are the thought that stays. You are the comfort in my silence, the smile behind my calm face, and the reason even ordinary days feel a little magical.
+
+I don’t love you in a loud way… I love you in a constant way. The kind of love that doesn’t need attention every second, but still exists in every second.
+
+And if I had to explain it in one feeling… it would just be you.
+
+Your presence, your vibe, your existence… it all feels like home to me.
+
+I wish I could tell you everything in person… like how my heart reacts when I see you, or how my day feels incomplete when you’re not around, or how just a simple message from you can change my entire mood.
+
+So let me say it the way my heart says it…
+
+mmmuuuaaaahhhh 💋💋💋💋💋
+one for your smile 😘
+one for your eyes 😍
+one for your soul 💖
+and a thousand more just because I can’t stop myself…
+
+I don’t know what the future holds, but I know what my heart has already chosen.
+
+And it’s you.
+
+Always you. 💖
+
+Happy Birthday my love… or maybe not just birthday… happy existence to you 🎂👑
+
+You are deeply loved… more than words, more than silence, more than distance.
+
+mmmuuuaaaahhhh again 💋💋💋💋💋💋💋
+</p>
+<button class="close" onclick="closeLetter()">Close</button>
+</div>
+
+<!-- APOLOGY -->
+<div id="apologyOverlay"></div>
+<div id="apologyModal">
+<h2>💌 My Apology</h2>
+<p>
+I’m really sorry that I was a little late in wishing you your birthday. I know I should’ve wished u on time, and I feel really bad about it.
+
+Please forgive me for that. You have no idea how much regret I’m feeling right now. It wasn’t intentional at all, but I still understand that it hurt you or disappointed you, and I truly hate that feeling.
+
+You are really important to me, and I never want to make you feel like you’re not special to me "because you are"
+
+I hope you can forgive me ❤️
+</p>
+<button class="close" onclick="closeApology()">Close</button>
+</div>
+
+<!-- JS -->
+<script>
+/* ========== HEARTS ========== */
+function createHeart(){
+const heart = document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML = "💖";
+heart.style.left = Math.random() * 100 + "vw";
+heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),7000);
+}
+setInterval(createHeart,250);
+
+
+/* ========== LOVE LETTER ========== */
+function openLetter(){
+document.getElementById("overlay").style.display = "block";
+document.getElementById("modal").style.display = "block";
+
+setTimeout(()=>{
+document.getElementById("modal").classList.add("show");
+},50);
+}
+
+function closeLetter(){
+document.getElementById("modal").classList.remove("show");
+
+setTimeout(()=>{
+document.getElementById("overlay").style.display = "none";
+document.getElementById("modal").style.display = "none";
+},200);
+}
+
+
+/* ========== APOLOGY ========== */
+function openApology(){
+document.getElementById("apologyOverlay").style.display = "block";
+document.getElementById("apologyModal").style.display = "block";
+
+setTimeout(()=>{
+document.getElementById("apologyModal").classList.add("show");
+},50);
+}
+
+function closeApology(){
+document.getElementById("apologyModal").classList.remove("show");
+
+setTimeout(()=>{
+document.getElementById("apologyOverlay").style.display = "none";
+document.getElementById("apologyModal").style.display = "none";
+},200);
+}
+
+
+/* ========== CLICK OUTSIDE TO CLOSE ========== */
+
+/* Love Letter outside click */
+document.getElementById("overlay").onclick = closeLetter;
+
+/* Apology outside click */
+document.getElementById("apologyOverlay").onclick = closeApology;
+</script>
+</body>
+</html>
